@@ -18,6 +18,7 @@ task(`deploy-${AaveToken}`, `Deploys the ${AaveToken} contract`)
     }
 
     console.log(`\n- ${AaveToken} deployment`);
+    console.log(`\tNetwork: ${localBRE.network.name} (chainId: ${localBRE.network.config.chainId})`);
 
     console.log(`\tDeploying ${AaveToken} implementation ...`);
     const aaveTokenImpl = await deployAaveToken(verify);
